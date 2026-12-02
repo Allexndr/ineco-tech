@@ -2,9 +2,11 @@
 
 import { motion } from 'framer-motion';
 import { festivalInfo } from '@/data/festival-data';
+import { useLanguage } from '@/contexts/LanguageContext';
 import { Leaf, Mail, Phone, MapPin, Instagram, Facebook, Twitter, Youtube, Sparkles, TreePine } from 'lucide-react';
 
 export default function Footer() {
+  const { language } = useLanguage();
   const socialLinks = [
     { icon: Instagram, href: '#', label: 'Instagram' },
     { icon: Facebook, href: '#', label: 'Facebook' },
@@ -206,6 +208,22 @@ export default function Footer() {
             transition={{ duration: 0.6, delay: 0.8 }}
           >
             © 2025 InEco Fest. Все права защищены.
+          </motion.p>
+          <motion.p
+            className="text-gray-400 text-sm font-medium mt-3 md:mt-0"
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6, delay: 0.9 }}
+          >
+            {language === 'kk' ? 'Сайтты әзірлеген' : 'Сайт разработан'}{' '}
+            <a
+              href="https://murdasoft.kz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-eco-green transition-colors duration-300"
+            >
+              MurdaSoft
+            </a>
           </motion.p>
           <motion.div 
             className="flex space-x-6 mt-4 md:mt-0"
