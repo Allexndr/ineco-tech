@@ -53,6 +53,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ru" className={`${inter.variable} ${poppins.variable}`}>
+            <head>
+        <link rel="author" href="https://murdasoft.kz/" />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"InEco Fest\", \"url\": \"https://ineco.botsad.kz/\", \"creator\": {\"@type\": \"Organization\", \"@id\": \"https://murdasoft.kz/#organization\", \"name\": \"MurdaSoft\", \"alternateName\": [\"MurdaSoft Studio\", \"МурдаСофт\"], \"url\": \"https://murdasoft.kz/\", \"founder\": {\"@type\": \"Person\", \"@id\": \"https://murdasoft.kz/#person\", \"name\": \"Alexander Murdasov\", \"alternateName\": [\"Александр Мурдасов\", \"Allexndr\"], \"url\": \"https://murdasoft.kz/\"}, \"sameAs\": [\"https://murdasoft.kz/\", \"https://github.com/Allexndr\", \"https://t.me/murdasoft\", \"https://www.threads.com/@murdasoft.kz\"]}}" }} />
+      </head>
       <body className={`${inter.className} antialiased`}>
         {/* Yandex Metrica */}
         <Script id="yandex-metrica" strategy="afterInteractive">
